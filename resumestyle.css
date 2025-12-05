@@ -1,0 +1,168 @@
+/* --- Font Imports (Assume these are linked from Google Fonts in your <head>) --- */
+/* For example: @import url('fonts.googleapis.com'); */
+
+.lovers-quarrel-regular { font-family: "Lovers Quarrel", cursive; font-weight: 400; font-style: normal; }
+.charmonman-regular { font-family: "Charmonman", cursive; font-weight: 400; font-style: normal; }
+.charmonman-bold { font-family: "Charmonman", cursive; font-weight: 700; font-style: normal; }
+
+/* --- Global Resets & Body Styles --- */
+img, video {
+  max-width: 100%;    /* Images never exceed container width */
+  height: auto;       /* Maintains aspect ratio automatically */
+  display: block;     /* Helps with centering and flow */
+  margin: 10px 0;
+}
+
+body {
+  background-color: #FFCC97; 
+  background-image: url('custombkgbig.jpg');
+  background-size: contain;
+  background-repeat: repeat-x;
+  font-size: 18px; 
+  padding: 20px; 
+  font-family: sans-serif; 
+}
+
+header {
+    font-family:"Lovers Quarrel", cursive;
+    font-size: 150px;
+    text-align: right;
+    margin-right: 30px;
+    color:antiquewhite
+}
+
+.dropdown { 
+  position: fixed; top: 0; margin:10px; z-index: 10; 
+}
+.dropbtn {  
+  background-color: #3f0606; color: rgb(255, 246, 234); padding: 16px;
+  font-size: 30px; font-family:"Lovers Quarrel", cursive; border-style: groove; cursor: pointer;
+}
+.dropdown-content {
+  display: none; position: absolute; color:antiquewhite;
+  background-color: #783d1b; min-width: 200px;
+  box-shadow: 0px 8px 16px 0px rgba(139, 63, 63, 0.2);
+}
+.dropdown-content a { 
+  color: antiquewhite; padding: 12px 16px; display: block;
+ }
+.dropdown-content a:hover {
+   background-color: #864f0cb6;
+   }
+.dropdown:hover .dropdown-content { 
+  display: block;
+ }
+.dropdown:hover .dropbtn { 
+  background-color: #743606; 
+}
+
+
+.job-entry {
+    margin-bottom: 40px;
+    padding: 15px;
+    border: 1px solid #783d1b;
+    background-color: rgba(255, 255, 255, 0.85); /* Semi-transparent background for readability */
+    border-radius: 5px;
+  
+}
+
+.job-details {
+    font-family: "Charmonman", cursive;
+    font-weight: bold;
+    font-size: 30px;
+    display: inline;
+    padding: 0;      
+}
+
+
+.job-date, .job-title {
+       display: flex;               
+    justify-content: space-between; 
+    width: 100%;                  
+    margin-bottom: 10px;    
+}
+
+.job-date {
+
+      font-size: 20px;
+
+}
+
+.job-media {
+    display: flex;       
+    gap: 20px;           
+    align-items: center; 
+    flex-wrap: wrap;     
+}
+
+.job-media img {
+    flex: 10; 
+    min-width: 0;
+ 
+    height:fit-content  
+}
+.job-media video {
+    flex: 5; 
+    min-width: 0; 
+    height:auto;  
+}
+
+
+
+
+@media (max-width: 768px) { /*mobile*/
+    header { font-size: 80px; margin-right: 10px; }
+   .job-media img {
+        max-width: 50%;
+        height: auto;
+        object-fit: contain; 
+    } 
+}
+
+@media (min-width: 768px) {/* desktop/tablet*/
+
+    body {
+        max-width: 1100px; 
+        margin-left: auto;
+        margin-right: auto;
+    }
+    header { 
+      font-size: 80px; margin-right: 10px;
+     }
+
+#pizza-pic {
+
+  width: 1000px;
+  height: auto;
+  border: 4px solid red; 
+  margin: 20px auto;
+
+
+}
+
+  video {
+ 
+  size:50%;
+  border: 4px solid red; 
+}
+
+#thriveselfie, #gym {
+
+  border: 4px solid rgb(255, 141, 53); 
+
+
+}
+
+#chromebook, #minecraft, #itselfie, #youtube {
+
+    border: 4px solid rgb(111, 190, 255); 
+
+}
+
+#farm, #farmcafe, #farmselfie {
+
+    border: 4px solid rgb(71, 102, 63); 
+
+}
+
+}
